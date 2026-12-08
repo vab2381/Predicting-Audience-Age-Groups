@@ -1,6 +1,6 @@
 # Классификация возрастных групп аудитории
 
-[English version](README.md) · [**Открыть тетрадку**](audience_age_group_classification_RU.ipynb)
+[English version](README.md) · [**Открыть полный анализ**](audience_age_group_classification_RU.ipynb)
 
 ## Исходная задача
 

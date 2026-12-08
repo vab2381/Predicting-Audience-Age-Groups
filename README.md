@@ -1,6 +1,6 @@
 # Audience Age Group Classification
 
-[Русская версия](README_RU.md) · [**Open notebook**](audience_age_group_classification_EN.ipynb)
+[Русская версия](README_RU.md) · [**Full analysis in Russian**](audience_age_group_classification_RU.ipynb)
 
 ## Business objective
 
